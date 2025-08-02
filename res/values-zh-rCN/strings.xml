@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_bar_home_description">转到首页</string>
+    <string name="abc_action_bar_up_description">转到上一层级</string>
+    <string name="abc_action_menu_overflow_description">更多选项</string>
+    <string name="abc_action_mode_done">完成</string>
+    <string name="abc_activity_chooser_view_see_all">查看全部</string>
+    <string name="abc_activitychooserview_choose_application">选择应用</string>
+    <string name="abc_capital_off">关闭</string>
+    <string name="abc_capital_on">开启</string>
+    <string name="abc_menu_alt_shortcut_label">Alt+</string>
+    <string name="abc_menu_ctrl_shortcut_label">Ctrl+</string>
+    <string name="abc_menu_delete_shortcut_label">Delete 键</string>
+    <string name="abc_menu_enter_shortcut_label">Enter 键</string>
+    <string name="abc_menu_function_shortcut_label">Fn+</string>
+    <string name="abc_menu_meta_shortcut_label">Meta+</string>
+    <string name="abc_menu_shift_shortcut_label">Shift+</string>
+    <string name="abc_menu_space_shortcut_label">空格键</string>
+    <string name="abc_menu_sym_shortcut_label">Sym+</string>
+    <string name="abc_prepend_shortcut_label">Menu+</string>
+    <string name="abc_search_hint">搜索…</string>
+    <string name="abc_searchview_description_clear">清除查询</string>
+    <string name="abc_searchview_description_query">搜索查询</string>
+    <string name="abc_searchview_description_search">搜索</string>
+    <string name="abc_searchview_description_submit">提交查询</string>
+    <string name="abc_searchview_description_voice">语音搜索</string>
+    <string name="abc_shareactionprovider_share_with">分享对象</string>
+    <string name="abc_shareactionprovider_share_with_application">与%s分享</string>
+    <string name="abc_toolbar_collapse_description">收起</string>
+    <string name="about">关于</string>
+    <string name="about_tv1">App 版本</string>
+    <string name="allbum">专辑名</string>
+    <string name="am">上午</string>
+    <string name="app_name">STAR LIGHTING</string>
+    <string name="artist">歌手</string>
+    <string name="bind_ble">已绑定设备</string>
+    <string name="ble_connected">已连接</string>
+    <string name="ble_connecting">连接中</string>
+    <string name="ble_disconnected">未连接</string>
+    <string name="bottom_color">调色</string>
+    <string name="bottom_mic">麦克风</string>
+    <string name="bottom_mode">模式</string>
+    <string name="bottom_music">音乐</string>
+    <string name="bottom_timer">定时</string>
+    <string name="cancel">取消</string>
+    <string name="classic">经典</string>
+    <string name="cmode1">七彩渐变</string>
+    <string name="cmode10">七彩呼吸</string>
+    <string name="cmode100">黄底青点跑动</string>
+    <string name="cmode101">青底紫点跑动</string>
+    <string name="cmode102">紫底白点跑动</string>
+    <string name="cmode103">红底白点跑动</string>
+    <string name="cmode104">红底七色跑动</string>
+    <string name="cmode105">绿底七色跑动</string>
+    <string name="cmode106">蓝底七色跑动</string>
+    <string name="cmode107">黄底七色跑动</string>
+    <string name="cmode108">青底七色跑动</string>
+    <string name="cmode109">紫底七色跑动</string>
+    <string name="cmode11">红黄交替渐变</string>
+    <string name="cmode110">白底七色跑动</string>
+    <string name="cmode111">蓝底绿点跑动</string>
+    <string name="cmode112">红底绿点跑动</string>
+    <string name="cmode113">蓝底红点跑动</string>
+    <string name="cmode114">黄底青点跑动</string>
+    <string name="cmode115">紫底黄点跑动</string>
+    <string name="cmode116">黄底白点跑动</string>
+    <string name="cmode117">白底黄点跑动</string>
+    <string name="cmode12">红紫交替渐变</string>
+    <string name="cmode13">绿青交替渐变</string>
+    <string name="cmode14">绿黄交替渐变</string>
+    <string name="cmode15">蓝紫交替渐变</string>
+    <string name="cmode16">红色跑马</string>
+    <string name="cmode17">绿色跑马</string>
+    <string name="cmode18">蓝色跑马</string>
+    <string name="cmode19">黄色跑马</string>
+    <string name="cmode2">幻彩</string>
+    <string name="cmode20">青色跑马</string>
+    <string name="cmode21">紫色跑马</string>
+    <string name="cmode22">白色跑马</string>
+    <string name="cmode23">七彩追光</string>
+    <string name="cmode24">红绿蓝追光</string>
+    <string name="cmode25">黄青紫追光</string>
+    <string name="cmode26">七彩飘动</string>
+    <string name="cmode27">红绿蓝飘动</string>
+    <string name="cmode28">黄青紫飘动</string>
+    <string name="cmode29">七彩刷色</string>
+    <string name="cmode3">七彩能量</string>
+    <string name="cmode30">红绿蓝刷色</string>
+    <string name="cmode31">黄青紫刷色</string>
+    <string name="cmode32">七彩刷色拉闭幕</string>
+    <string name="cmode33">红绿蓝刷色拉闭幕</string>
+    <string name="cmode34">黄青紫刷色拉闭幕</string>
+    <string name="cmode35">七彩开闭幕</string>
+    <string name="cmode36">红绿蓝开闭幕</string>
+    <string name="cmode37">黄青紫开闭幕</string>
+    <string name="cmode38">红色开闭幕</string>
+    <string name="cmode39">绿色开闭幕</string>
+    <string name="cmode4">七彩跳变</string>
+    <string name="cmode40">蓝色开闭幕</string>
+    <string name="cmode41">黄色开闭幕</string>
+    <string name="cmode42">青色开闭幕</string>
+    <string name="cmode43">紫色开闭幕</string>
+    <string name="cmode44">白色开闭幕</string>
+    <string name="cmode45">七色明暗过渡</string>
+    <string name="cmode46">蓝红绿明暗过渡</string>
+    <string name="cmode47">紫青黄明暗过渡</string>
+    <string name="cmode48">六色明暗过渡红色</string>
+    <string name="cmode49">六色明暗过渡绿色</string>
+    <string name="cmode5">红绿蓝跳变</string>
+    <string name="cmode50">六色明暗过渡蓝色</string>
+    <string name="cmode51">六色明暗过渡青色</string>
+    <string name="cmode52">六色明暗过渡黄色</string>
+    <string name="cmode53">六色明暗过渡紫色</string>
+    <string name="cmode54">六色明暗过渡白色</string>
+    <string name="cmode55">七彩流水</string>
+    <string name="cmode56">蓝绿红流水</string>
+    <string name="cmode57">紫青黄流水</string>
+    <string name="cmode58">红绿流水</string>
+    <string name="cmode59">绿蓝流水</string>
+    <string name="cmode6">黄青紫跳变</string>
+    <string name="cmode60">黄蓝流水</string>
+    <string name="cmode61">黄青流水</string>
+    <string name="cmode62">青紫流水</string>
+    <string name="cmode63">黑白流水</string>
+    <string name="cmode64">白红白流动</string>
+    <string name="cmode65">白绿白流动</string>
+    <string name="cmode66">白蓝白流动</string>
+    <string name="cmode67">白黄白流动</string>
+    <string name="cmode68">白青白流动</string>
+    <string name="cmode69">白紫白流动</string>
+    <string name="cmode7">七色频闪</string>
+    <string name="cmode70">红白红流动</string>
+    <string name="cmode71">绿白绿流动</string>
+    <string name="cmode72">蓝白蓝流动</string>
+    <string name="cmode73">黄白黄流动</string>
+    <string name="cmode74">青白青流动</string>
+    <string name="cmode75">紫白紫流动</string>
+    <string name="cmode76">七彩拖尾</string>
+    <string name="cmode77">红色拖尾</string>
+    <string name="cmode78">绿色拖尾</string>
+    <string name="cmode79">蓝色拖尾</string>
+    <string name="cmode8">红绿蓝频闪</string>
+    <string name="cmode80">黄色拖尾</string>
+    <string name="cmode81">青色拖尾</string>
+    <string name="cmode82">紫色拖尾</string>
+    <string name="cmode83">白色拖尾</string>
+    <string name="cmode84">红色跑动</string>
+    <string name="cmode85">绿色跑动</string>
+    <string name="cmode86">蓝色跑动</string>
+    <string name="cmode87">黄色跑动</string>
+    <string name="cmode88">青色跑动</string>
+    <string name="cmode89">紫色跑动</string>
+    <string name="cmode9">黄青紫频闪</string>
+    <string name="cmode90">白色跑动</string>
+    <string name="cmode91">七色跑动</string>
+    <string name="cmode92">蓝绿红跑动</string>
+    <string name="cmode93">紫青黄跑动</string>
+    <string name="cmode94">蓝紫青黄跑动</string>
+    <string name="cmode95">蓝绿青黄跑动</string>
+    <string name="cmode96">白底红点跑动</string>
+    <string name="cmode97">红底绿点跑动</string>
+    <string name="cmode98">绿底蓝点跑动</string>
+    <string name="cmode99">蓝底黄点跑动</string>
+    <string name="connect">连接</string>
+    <string name="del_ble">删除</string>
+    <string name="dialog_ble_message">蓝牙连接需要蓝牙权限，请允许APP使用蓝牙权限</string>
+    <string name="dialog_ble_title">请打开启蓝牙权限</string>
+    <string name="dialog_gps_message">蓝牙连接需要GPS权限，请允许APP使用GPS权限</string>
+    <string name="dialog_gps_title">请开启GPS权限</string>
+    <string name="dialog_position_message">蓝牙连接需要位置权限，请允许APP使用位置权限</string>
+    <string name="dialog_position_title">请开启位置权限</string>
+    <string name="dialog_scan_message">蓝牙扫描需要附近设备许可，请允许APP使用附近设备权限</string>
+    <string name="dialog_scan_title">请打开附近设备权限</string>
+    <string name="direction">方向</string>
+    <string name="hour">时</string>
+    <string name="input_true_point">请输入规定范围内的灯带点数</string>
+    <string name="instruct1">"HaiLite 使用说明：
+1.打开手机蓝牙。
+2.打开手机位置信息。
+3.打开CT008 设备;
+4.打开HaiLite App。
+5.搜索到蓝牙设备名 CT008："</string>
+    <string name="instruct2">6.点击“未连接”，连接成功以后就可以操作APP里面的相关功能了。</string>
+    <string name="instruct3">7.APP功能如下 调色---模式---音乐---麦克风---定时功能。</string>
+    <string name="instruct4">8.调色功能可以选择自己喜欢的颜色。</string>
+    <string name="instruct5">9.模式界面可以选择自己喜欢的灯光模式。</string>
+    <string name="instruct6">"10.音乐界面可以播放手机中的本地音乐，灯光随着音乐的频率闪烁。
+(注意：App需要获取存储权限)"</string>
+    <string name="instruct7">11.麦克风界面，灯光随着麦克风声音的大小闪烁。</string>
+    <string name="instruct8">12.定时界面，可以设置产品的开关机时间。</string>
+    <string name="instruct_tv1">连接您的设备</string>
+    <string name="instruct_tv2">点击</string>
+    <string name="instruct_tv3">按钮打开设备列表</string>
+    <string name="instruct_tv4">"准备匹配
+
+ 通过选择不同颜色
+ 改变灯光的色彩
+
+ 模式
+ 从多种灯光模式中选择
+ 自定义您的照明体验
+
+ 麦克风
+ 将您手机的麦克风连接到设备
+ 让您的灯光变为
+ 声音围绕着你
+
+ 音乐
+ 将您手机的音乐播放器连接到设备
+ 让您的灯光变为
+ 您最喜欢的曲子的声音
+
+ 定时
+ 使用内置的定时器来设置
+ 设备上的定时"</string>
+    <string name="instructions">说明</string>
+    <string name="liangdu">亮度</string>
+    <string name="line_set">线序调整</string>
+    <string name="mic_device">外麦</string>
+    <string name="mic_energy">能量</string>
+    <string name="mic_phone">手机麦</string>
+    <string name="mic_rhythm">节奏</string>
+    <string name="mic_scroll">滚动</string>
+    <string name="mic_spectrum">频谱</string>
+    <string name="mic_ssy">麦克风灵敏度</string>
+    <string name="mingdu">明度</string>
+    <string name="minute">分</string>
+    <string name="nav_app_bar_navigate_up_description">转到上一层级</string>
+    <string name="nav_app_bar_open_drawer_description">打开抽屉式导航栏</string>
+    <string name="percentage">占比</string>
+    <string name="pm">下午</string>
+    <string name="point_num">灯带点总数</string>
+    <string name="point_set">点数设置</string>
+    <string name="positive">正</string>
+    <string name="preset">常用</string>
+    <string name="repeat">重复</string>
+    <string name="reverse">反</string>
+    <string name="ring">色环</string>
+    <string name="scan_ble">扫描设备</string>
+    <string name="search_menu_title">搜索</string>
+    <string name="set">设置</string>
+    <string name="song_name">歌名</string>
+    <string name="song_time">00:00</string>
+    <string name="speed">速度</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+    <string name="tab_mode1">基本</string>
+    <string name="tab_mode2">开合</string>
+    <string name="tab_mode3">过渡</string>
+    <string name="tab_mode4">流水</string>
+    <string name="tab_mode5">流动</string>
+    <string name="tab_mode6">拖尾</string>
+    <string name="tab_mode7">跑动</string>
+    <string name="time">时间:</string>
+    <string name="timer_close">关闭</string>
+    <string name="timer_close_light">定时关灯</string>
+    <string name="timer_open">开启</string>
+    <string name="timer_open_light">定时开灯</string>
+    <string name="tip_open_ble">请打开手机蓝牙重新连接</string>
+    <string name="title_color">调色</string>
+    <string name="title_mic">麦克风</string>
+    <string name="title_mode">模式</string>
+    <string name="title_music">音乐</string>
+    <string name="title_timer">定时</string>
+    <string name="top_center">STAR LIGHTING</string>
+    <string name="tv_switch">on/off</string>
+    <string name="w1">一</string>
+    <string name="w2">二</string>
+    <string name="w3">三</string>
+    <string name="w4">四</string>
+    <string name="w5">五</string>
+    <string name="w6">六</string>
+    <string name="w7">日</string>
+    <string name="warm_cold">单色</string>
+    <string name="wheel">色盘</string>
+    <string name="yes">确认</string>
+</resources>

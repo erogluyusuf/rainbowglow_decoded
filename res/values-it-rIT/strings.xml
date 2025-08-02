@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about">Informazioni</string>
+    <string name="about_tv1">"Versione dell'app"</string>
+    <string name="allbum">Titolo Allbum</string>
+    <string name="am">AM</string>
+    <string name="app_name">STAR LIGHTING</string>
+    <string name="artist">Artista</string>
+    <string name="bind_ble">Dispositivo associato</string>
+    <string name="ble_connected">Connesso</string>
+    <string name="ble_connecting">Connessione</string>
+    <string name="ble_disconnected">Disconnesso</string>
+    <string name="bottom_color">Regola</string>
+    <string name="bottom_mic">Microfono</string>
+    <string name="bottom_mode">Modalità</string>
+    <string name="bottom_music">Musica</string>
+    <string name="bottom_timer">Programma</string>
+    <string name="cancel">Annulla</string>
+    <string name="classic">Classico</string>
+    <string name="cmode1">7 colors gradient</string>
+    <string name="cmode10">7 colors breath</string>
+    <string name="cmode100">Yellow background and blue dots running</string>
+    <string name="cmode101">Blue background and purple dots are running</string>
+    <string name="cmode102">White dots running on purple background</string>
+    <string name="cmode103">Red background and white dots running</string>
+    <string name="cmode104">7 colors running with red background</string>
+    <string name="cmode105">7 colors running with green background</string>
+    <string name="cmode106">7 colors running with blue background</string>
+    <string name="cmode107">7 colors yellow background running</string>
+    <string name="cmode108">Green background 7 colors running</string>
+    <string name="cmode109">7 colors running with purple background</string>
+    <string name="cmode11">Alternate red-yellow gradient</string>
+    <string name="cmode110">7 colors running on white background</string>
+    <string name="cmode111">Blue background and green dot running</string>
+    <string name="cmode112">Red background and green dot running</string>
+    <string name="cmode113">Red dot on the blue background running</string>
+    <string name="cmode114">Yellow background and blue dots running</string>
+    <string name="cmode115">The yellow dots on the purple bottom running</string>
+    <string name="cmode116">Yellow background and white dots running</string>
+    <string name="cmode117">Yellow dots on white background running</string>
+    <string name="cmode12">Alternate red-purple gradient</string>
+    <string name="cmode13">Green-green alternate gradient</string>
+    <string name="cmode14">Alternate green-yellow gradient</string>
+    <string name="cmode15">Blue-purple alternating gradient</string>
+    <string name="cmode16">Red horse racing</string>
+    <string name="cmode17">Green horse racing</string>
+    <string name="cmode18">Blue horse racing</string>
+    <string name="cmode19">Yellow horse racing</string>
+    <string name="cmode2">Symphony</string>
+    <string name="cmode20">Cyan horse racing</string>
+    <string name="cmode21">Purple horse racing</string>
+    <string name="cmode22">White horse racing</string>
+    <string name="cmode23">Colorful chasing light</string>
+    <string name="cmode24">Red-green-blue follow-up</string>
+    <string name="cmode25">Yellow-cyan-purple follow-up light</string>
+    <string name="cmode26">Colorful fluttering</string>
+    <string name="cmode27">Red-green-blue fluttering</string>
+    <string name="cmode28">Yellow-cyan-purple fluttering</string>
+    <string name="cmode29">Colorful brushing</string>
+    <string name="cmode3">Colorful energy</string>
+    <string name="cmode30">Red-green-blue color brushing</string>
+    <string name="cmode31">Yellow-cyan-purple color brushing</string>
+    <string name="cmode32">Colorful brush color brush closed-pull</string>
+    <string name="cmode33">Red-green-blue color brush closed-pull</string>
+    <string name="cmode34">Yellow-cyan-purple color brush closed-pull</string>
+    <string name="cmode35">7 colors opening-closing</string>
+    <string name="cmode36">Red-green-blue opening-closing</string>
+    <string name="cmode37">Yellow-cyan-purple opening-closes</string>
+    <string name="cmode38">Red opening-closing</string>
+    <string name="cmode39">Green opening-closing</string>
+    <string name="cmode4">Colorful jumps</string>
+    <string name="cmode40">Blue opening-closing</string>
+    <string name="cmode41">Yellow opening-closing</string>
+    <string name="cmode42">Cyan opening-closing</string>
+    <string name="cmode43">purple opening-closing</string>
+    <string name="cmode44">White opening-closing</string>
+    <string name="cmode45">7 colors light-dark transition</string>
+    <string name="cmode46">Blue-red-green light-dark transition</string>
+    <string name="cmode47">Violet-green-yellow light-dark transition</string>
+    <string name="cmode48">6 colors light-dark transition red</string>
+    <string name="cmode49">6 colors light-dark transition green</string>
+    <string name="cmode5">Red-green-blue jumps</string>
+    <string name="cmode50">6 colors light-dark transition blue</string>
+    <string name="cmode51">6 colors light-dark transition cyan</string>
+    <string name="cmode52">6 colors light-dark transition yellow</string>
+    <string name="cmode53">6 colors light-dark transition purple</string>
+    <string name="cmode54">6 colors light-dark transition white</string>
+    <string name="cmode55">7 colors flowing water</string>
+    <string name="cmode56">Blue-green-red running water</string>
+    <string name="cmode57">Purple-green-yellow running water</string>
+    <string name="cmode58">Red-green running water</string>
+    <string name="cmode59">Green-blue running water</string>
+    <string name="cmode6">Yellow-blue-purple jumps</string>
+    <string name="cmode60">Yellow-blue running water</string>
+    <string name="cmode61">Yellow-cyan running water</string>
+    <string name="cmode62">Blue-purple running water</string>
+    <string name="cmode63">Black-white running water</string>
+    <string name="cmode64">White-red-white flow</string>
+    <string name="cmode65">White-green-white flow</string>
+    <string name="cmode66">White-blue-white flow</string>
+    <string name="cmode67">White-yellow-white flow</string>
+    <string name="cmode68">White-green-white flow</string>
+    <string name="cmode69">White purple-white flow</string>
+    <string name="cmode7">7 colors strobe</string>
+    <string name="cmode70">Red-white-red flow</string>
+    <string name="cmode71">Green-white-green flow</string>
+    <string name="cmode72">Blue-white-blue flow</string>
+    <string name="cmode73">yellow-white-yellow flow</string>
+    <string name="cmode74">Blue-white-blue flow</string>
+    <string name="cmode75">Purple-white-purple flow</string>
+    <string name="cmode76">7 colors trailing</string>
+    <string name="cmode77">Red trailing</string>
+    <string name="cmode78">Green trailing</string>
+    <string name="cmode79">Blue trailing</string>
+    <string name="cmode8">Red-green-blue strobe</string>
+    <string name="cmode80">Yellow trailing</string>
+    <string name="cmode81">Cyan tailing</string>
+    <string name="cmode82">Purple tailing</string>
+    <string name="cmode83">White trailing</string>
+    <string name="cmode84">Red running</string>
+    <string name="cmode85">Green running</string>
+    <string name="cmode86">Blue running</string>
+    <string name="cmode87">Yellow running</string>
+    <string name="cmode88">Cyan running</string>
+    <string name="cmode89">Purple running</string>
+    <string name="cmode9">Yellow-purple-blue strobe</string>
+    <string name="cmode90">White running</string>
+    <string name="cmode91">7 colors running</string>
+    <string name="cmode92">Blue-green-red running</string>
+    <string name="cmode93">Purple-cyan-yellow running</string>
+    <string name="cmode94">Blue-purple-cyan-yellow running</string>
+    <string name="cmode95">Blue-green-cyan-yellow running</string>
+    <string name="cmode96">Red dot on white background running</string>
+    <string name="cmode97">Red background and green dot running</string>
+    <string name="cmode98">Green background and blue dot running</string>
+    <string name="cmode99">Yellow dot on the blue background running</string>
+    <string name="connect">Connetti</string>
+    <string name="del_ble">Elimina</string>
+    <string name="dialog_ble_message">"La connessione Bluetooth richiede l'autorizzazione Bluetooth, consenti all'APP di utilizzare l'autorizzazione Bluetooth"</string>
+    <string name="dialog_ble_title">Attiva i permessi bluetooth</string>
+    <string name="dialog_gps_message">"La connessione Bluetooth richiede l'autorizzazione GPS, consenti all'APP di utilizzare l'autorizzazione GPS"</string>
+    <string name="dialog_gps_title">Attiva i permessi GPS</string>
+    <string name="dialog_position_message">"La connessione Bluetooth richiede l'autorizzazione alla posizione, consentire all'APP di utilizzare l'autorizzazione alla posizione"</string>
+    <string name="dialog_position_title">Attiva i permessi di targeting</string>
+    <string name="dialog_scan_message">"La scansione Bluetooth richiede l'autorizzazione di scansione Bluetooth, si prega di consentire all'APP di utilizzare l'autorizzazione di scansione Bluetooth"</string>
+    <string name="dialog_scan_title">Attiva i permessi di scansione Bluetooth</string>
+    <string name="direction">Direzione</string>
+    <string name="hour">Ora</string>
+    <string name="input_true_point">"Inserisci il numero di punti della striscia di luce all'interno dell'intervallo specificato"</string>
+    <string name="instruct_tv1">Collega la tua luce</string>
+    <string name="instruct_tv2">Tocca</string>
+    <string name="instruct_tv3">"pulsante per aprire l'elenco di"</string>
+    <string name="instruct_tv4">"dispositivi pronti per l'accoppiamento
+
+ Dai una scossa ai tuoi colori
+ Scuoti il​telefono per cambiare in modo casuale
+ il tuo colore chiaro
+
+ Modalità luce
+ Scegli tra oltre 30 modalità di illuminazione per
+ personalizza la tua esperienza di illuminazione
+
+ Utilizzo del microfono
+ Collega il microfono del tuo telefono a
+ l'app per cambiare la tua luce in
+ i suoni intorno a te
+
+ Musica
+ Collega il lettore musicale del tuo telefono a
+ l'app per cambiare la tua luce in
+ il suono della tua melodia preferita
+
+ Orario luci
+ Usa la pianificazione integrata per impostare il tuo
+ luci su un timer. Usale per svegliarti
+ su &amp; Di più!"</string>
+    <string name="instructions">Istruzioni</string>
+    <string name="liangdu">Luminosità</string>
+    <string name="line_set">Regolazione della sequenza di righe</string>
+    <string name="mic_device">Microfono dispositivo</string>
+    <string name="mic_energy">Energia</string>
+    <string name="mic_phone">Microfono del telefono</string>
+    <string name="mic_rhythm">ritmo</string>
+    <string name="mic_scroll">Scorri</string>
+    <string name="mic_spectrum">Spettro</string>
+    <string name="mic_ssy">Sensibilità microfono</string>
+    <string name="mingdu">Leggerezza</string>
+    <string name="minute">Minuto</string>
+    <string name="percentage">Percentuale</string>
+    <string name="pm">PM</string>
+    <string name="point_num">Numero totale di luci con punti</string>
+    <string name="point_set">Impostazione punti</string>
+    <string name="positive">P</string>
+    <string name="preset">Preset</string>
+    <string name="repeat">Ripeti</string>
+    <string name="reverse">R</string>
+    <string name="ring">Anello colorato</string>
+    <string name="scan_ble">Scansione dispositivo</string>
+    <string name="set">Impostazione</string>
+    <string name="song_name">Nome del brano</string>
+    <string name="song_time">00:00</string>
+    <string name="speed">Velocità</string>
+    <string name="tab_mode1">Base</string>
+    <string name="tab_mode2">Apertura &amp; chiusura</string>
+    <string name="tab_mode3">Transizione</string>
+    <string name="tab_mode4">Acqua corrente</string>
+    <string name="tab_mode5">Flusso</string>
+    <string name="tab_mode6">Coda</string>
+    <string name="tab_mode7">Corsa</string>
+    <string name="time">Ora:</string>
+    <string name="timer_close">Spegni</string>
+    <string name="timer_close_light">Programma disattivato</string>
+    <string name="timer_open">Accendi</string>
+    <string name="timer_open_light">Programma attivato</string>
+    <string name="tip_open_ble">Accendi il Bluetooth del telefono e riprova</string>
+    <string name="title_color">Regolazione colore</string>
+    <string name="title_mic">Microfono</string>
+    <string name="title_mode">Modalità luce</string>
+    <string name="title_music">Musica</string>
+    <string name="title_timer">Programma</string>
+    <string name="top_center">STAR LIGHTING</string>
+    <string name="tv_switch">acceso/spento</string>
+    <string name="w1">M</string>
+    <string name="w2">T</string>
+    <string name="w3">W</string>
+    <string name="w4">TH</string>
+    <string name="w5">F</string>
+    <string name="w6">SA</string>
+    <string name="w7">SU</string>
+    <string name="warm_cold">Caldo &amp; freddo</string>
+    <string name="wheel">Ruota dei colori</string>
+    <string name="yes">Sì</string>
+</resources>
